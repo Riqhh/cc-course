@@ -58,7 +58,7 @@ X: Yes, I agree.
 
 ### End result of using the Excel tool
 
-![Overview of the tool used](img/h6/h6-01.jpg)
+![Overview of the tool used](img/h6/h6-01.png)
 
 ## Part B - Succeeds?
 
